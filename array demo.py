@@ -59,3 +59,4 @@ print(counting(arr1, 6))
 temp = [20,30,25]
 arr1.fromlist(temp)
 print(arr1)
+
